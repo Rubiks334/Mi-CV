@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
-
+//HOLA
   // Contador dinámico de proyectos (contando elementos .item dentro de #proyectos)
   const proyectosSection = document.getElementById("proyectos");
   const contador = document.querySelector("#contador-proyectos span");
